@@ -18,6 +18,9 @@
   homebrew.brews = [
     # Additional brew just for MBP
     "gcx"
+    # Brew rather than nix: nixpkgs teleport 18.10.0 fails on darwin
+    # (disallowed LTO section __LLVM,__bitcode in librdp_client.a).
+    "teleport"
   ];
 
   homebrew.taps = [

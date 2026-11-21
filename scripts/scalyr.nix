@@ -7,7 +7,7 @@ pkgs.stdenv.mkDerivation {
 
   src = pkgs.fetchurl {
     url = "https://raw.githubusercontent.com/scalyr/scalyr-tool/master/scalyr";
-    hash = "sha256-xPfpkCmTJd2tCSHD/LOT+ws3SYbprhLBzcw6aA3fBaQ=";
+    hash = "sha256-cYl+tho3606ktgoI4eKbQAnF2IdcLfX2aHCwYB6fX28=";
   };
 
   dontUnpack = true;

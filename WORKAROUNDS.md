@@ -13,6 +13,19 @@ Temporary deviations from upstream applied to this config to work around bugs we
 
 ## Open
 
+### `teleport` built from brew — nixpkgs build fails on darwin (LTO bitcode in `librdp_client.a`)
+
+- **Opened**: 2026-11-17
+- **Last reproduced**: 2026-11-17 (nixpkgs teleport 18.10.0)
+
+The nix build fails with `disallowed LTO section __LLVM,__bitcode in #cgo LDFLAGS: .../lib/librdp_client.a` (Go's cgo linker-flag check rejects the Rust RDP client static lib).
+
+Workaround: dropped `teleport` from `hosts/mbp/home.nix` and added it to `hosts/mbp/homebrewoverrides.nix` (bottled in homebrew-core).
+
+**Retest**: move `teleport` back into `home.packages`, run `just c`. If the build succeeds, remove the brew entry and this section.
+
+---
+
 ### `herdr-annotate` staged by nix — `plugin link` skips `[[build]]` and `plugin_root` resolves to the store
 
 - **Opened**: 2026-09-09

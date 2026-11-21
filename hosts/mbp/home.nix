@@ -39,7 +39,6 @@
     asciinema-agg
     inetutils
     # mosh # wrapper for `ssh` that better and not dropping connections
-    teleport
     xz # extract XZ archives
     zlib
 
