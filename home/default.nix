@@ -16,6 +16,7 @@
     ./karabiner
     ./nvim
     ./packages.nix
+    ./rex
     ./starship
     ./tmux
     # ./wezterm
