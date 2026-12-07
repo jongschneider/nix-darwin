@@ -53,7 +53,7 @@
         "raycast"
         "swiftbar"
         "claude"
-        "steipete/tap/codexbar"
+        "codexbar"
         "yaak"
       ]
       ++ lib.optionals (system == "aarch64-darwin") [
@@ -75,10 +75,6 @@
       }
       {
         name = "shaharia-lab/tap";
-        trusted = true;
-      }
-      {
-        name = "steipete/tap";
         trusted = true;
       }
     ];
