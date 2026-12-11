@@ -8,11 +8,11 @@
 {pkgs}:
 pkgs.stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "open-computer-use";
-  version = "1.1.6";
+  version = "1.1.7";
 
   src = pkgs.fetchurl {
     url = "https://registry.npmjs.org/open-computer-use/-/open-computer-use-${finalAttrs.version}.tgz";
-    hash = "sha256-YEoMi7TPDi9RmQtOGsVVk6lba2TT/IMbYTPFpTS7r5I=";
+    hash = "sha256-1qAFM63cSPSgPFAK2rtb/QOw19gQXFqY5lJU0YxctTk=";
   };
 
   nativeBuildInputs = [pkgs.makeWrapper];
