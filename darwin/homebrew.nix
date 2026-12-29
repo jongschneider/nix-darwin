@@ -51,7 +51,6 @@
         "xykong/tap/flux-markdown"
         "font-monaspace"
         "font-zed-mono-nerd-font"
-        "anomalyco/tap/hex"
         "karabiner-elements"
         "mitmproxy"
         "raycast"
@@ -62,6 +61,11 @@
       ]
       ++ lib.optionals (system == "aarch64-darwin") [
         "ghostty"
+        # Trust Hex only: validating the whole tap fails on its Thermite formula.
+        {
+          name = "anomalyco/tap/hex";
+          trusted = true;
+        }
       ];
 
     # Vendor taps only for packages homebrew-core does not carry. A tap-qualified
@@ -69,10 +73,7 @@
     # reports no error, since as far as it knows there is no newer version.
     # `just brew-audit` is what notices.
     taps = [
-      {
-        name = "anomalyco/tap";
-        trusted = true;
-      }
+      "anomalyco/tap"
       {
         name = "xykong/tap";
         trusted = true;
