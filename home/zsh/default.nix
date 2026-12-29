@@ -85,9 +85,9 @@
       shellAliases = {
         l = "yy";
         cl = "clear";
-        ccd = "claude --dangerously-skip-permissions --model claude-sonnet-5-5";
+        ccd = "claude --dangerously-skip-permissions --model sonnet";
         ccdo = "claude --dangerously-skip-permissions --model claude-opus-5-5";
-        ccdh = "claude --dangerously-skip-permissions --model claude-haiku-5-5";
+        ccdh = "claude --dangerously-skip-permissions --model haiku";
 
         killmysql = "sudo pkill mysql";
 
