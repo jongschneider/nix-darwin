@@ -1,5 +1,5 @@
 {
-  "plugin": "0.21.1",
+  "plugin": "0.27.1",
   "targets": {
     "aarch64-darwin": "aarch64-apple-darwin",
     "x86_64-darwin": "x86_64-apple-darwin",
@@ -9,12 +9,12 @@
   "binaries": {
     "plannotator-tui": {
       "release": "https://github.com/plannotator/plannotator-tui/releases/download/v{version}",
-      "version": "0.21.1",
+      "version": "0.27.1",
       "hashes": {
-        "aarch64-darwin": "sha256-rkn252pajEP5nHaqYWX+f6MEg0TpNB8QIvQTXO8TUxs=",
-        "x86_64-darwin": "sha256-fACaP7ltxc428GQWSkoXpgZE6SYMaidxczXVX3QTlzw=",
-        "aarch64-linux": "sha256-RMpRoI5+bNal0BoXcTqqfKmbvq2RcR0lvPhMK+I3SBY=",
-        "x86_64-linux": "sha256-aoM3fOE/MVyrw4Uo5fflnnk70VRb2KFQZ4UGNT41NB0="
+        "aarch64-darwin": "sha256-nVINuG9RXeaFUHQSAMi2/7G9JB2JamFAtrGjWFTGfVg=",
+        "x86_64-darwin": "sha256-ONpmQL8BzH4aGkvL0AM721HiZuCFDATGGT285fjfLzM=",
+        "aarch64-linux": "sha256-vbmxSqaHdvZKaXEPrfIWsbvU0YCNt1MUo7I0y7Znqco=",
+        "x86_64-linux": "sha256-6RLZD1JbS3WHxaInDVn+Nl8m8osgzJKEZgzJlLSQPbw="
       }
     },
     "herdr-annotate": {
