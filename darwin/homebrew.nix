@@ -18,7 +18,11 @@
       [
         "agent-browser"
         "displayplacer"
+        # Brew rather than nix: nixpkgs' fnox 1.51.0 build.rs needs Node 26 on PATH (macOS Touch ID UI).
+        "fnox"
         "helm"
+        # Brew rather than nix: nixpkgs' zig 0.16.0 (herdr build dep) fails to compile on darwin.
+        "herdr"
         "hunk"
         "lazygit"
         # Brew rather than nix: nixpkgs' mole-cleaner lags the upstream releases.

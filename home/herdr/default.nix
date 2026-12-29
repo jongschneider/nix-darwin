@@ -92,7 +92,7 @@ in {
   # running. It tolerates a down server (nothing to link against yet) and simply
   # re-links on the next switch once herdr has been launched at least once.
   home.activation.herdrLinkPlugins = lib.hm.dag.entryAfter ["writeBoundary"] ''
-    herdrBin=${pkgs.herdr}/bin/herdr
+    herdrBin=/opt/homebrew/bin/herdr
     for name in ${lib.concatStringsSep " " (lib.attrNames herdrPlugins)}; do
       dir="${config.xdg.configHome}/herdr/managed-plugins/$name"
       if [ -e "$dir/herdr-plugin.toml" ]; then

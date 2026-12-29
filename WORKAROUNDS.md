@@ -13,6 +13,32 @@ Temporary deviations from upstream applied to this config to work around bugs we
 
 ## Open
 
+### `fnox` built from brew — nixpkgs build fails on darwin (build.rs needs Node 26)
+
+- **Opened**: 2026-12-28
+- **Last reproduced**: 2026-12-28 (nixpkgs fnox 1.51.0)
+
+`fnox-core`'s `build.rs` shells out to Node.js 26 to build the macOS Touch ID approval UI and panics when `node` isn't in the sandbox.
+
+Workaround: dropped `fnox` from `hosts/{mbp,m4mini}/home.nix` and added it to `darwin/homebrew.nix` (bottled in homebrew-core).
+
+**Retest**: move `fnox` back into `home.packages`, run `just c`. If the build succeeds, remove the brew entry and this section.
+
+---
+
+### `herdr` built from brew — nixpkgs zig 0.16.0 fails to compile on darwin
+
+- **Opened**: 2026-12-28
+- **Last reproduced**: 2026-12-28 (nixpkgs herdr 0.9.5 / zig 0.16.0)
+
+`zig-0.16.0` fails in its bootstrap `zig2.c` with `incompatible pointer types passing 'uintptr_t *' to parameter of type 'uint64_t *'`, which takes `herdr` down with it.
+
+Workaround: dropped `herdr` from `hosts/{mbp,m4mini}/home.nix` and added it to `darwin/homebrew.nix` (bottled in homebrew-core).
+
+**Retest**: move `herdr` back into `home.packages`, run `just c`. If the build succeeds, remove the brew entry and this section.
+
+---
+
 ### `teleport` built from brew — nixpkgs build fails on darwin (LTO bitcode in `librdp_client.a`)
 
 - **Opened**: 2026-11-17

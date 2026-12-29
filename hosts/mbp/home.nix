@@ -48,10 +48,8 @@
     inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.sandbox-runtime
     llama-cpp
     fh
-    fnox
     gh
     glow
-    herdr
     gum
     # nodejs-slim
     # nodePackages_latest.jsonlint
