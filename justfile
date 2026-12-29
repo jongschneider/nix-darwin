@@ -63,7 +63,7 @@ brew-audit *args:
 switch hostname=host:
     #!/usr/bin/env bash
     if [[ "{{os()}}" == "macos" ]]; then
-        sudo darwin-rebuild switch --flake .#{{hostname}}
+        sudo darwin-rebuild switch --flake .#{{hostname}} || exit $?
         brew update && brew upgrade --yes --force && brew cleanup
     else
         home-manager switch --flake .#{{hostname}}
